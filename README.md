@@ -1,0 +1,1 @@
+# Projeto criado por May com proposito de aprender na pratica o uso da biblioteca OpenCV
